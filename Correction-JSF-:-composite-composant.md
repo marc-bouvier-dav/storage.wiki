@@ -8,7 +8,6 @@ Composant 005-persitence/src/main/webapp/resources/dav/formationListe.xhtml
       `xmlns:cc="http://xmlns.jcp.org/jsf/composite"`
       `xmlns:h="http://xmlns.jcp.org/jsf/html"`
       `xmlns:p="http://primefaces.org/ui">`
-
     `<!-- INTERFACE -->`
     `<cc:interface shortDescription="Ce composant permet d'afficher une liste de Formations">`
         `<cc:attribute name="rowSelectUpdate" type="java.lang.String"`
