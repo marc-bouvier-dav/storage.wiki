@@ -15,7 +15,6 @@ Composant 005-persitence/src/main/webapp/resources/dav/formationListe.xhtml
         `<cc:attribute name="value" type="java.util.Collection" shortDescription="Collection de Formation sur laquelle le tableau est construit"/>`
         `<cc:attribute name="selection" type="fr.davidson.sample.jee.domain.model.formation.Formation" shortDescription="Valeur sélectionnée"/>`
     `</cc:interface>`
-
     `<!-- IMPLEMENTATION -->`
     `<cc:implementation>`
         `<!-- Exercice 1. : https://github.com/marc-bouvier-dav/dav-jee-tuto/wiki/JSF-:-composite-composant -->`
