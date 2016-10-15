@@ -42,6 +42,7 @@ Composant 005-persitence/src/main/webapp/resources/dav/formationListe.xhtml
 ```
 Utilisation
 -----------
+Déclaration des composants dans l'entête de la facelet.
 ```
 <?xml version='1.0' encoding='UTF-8' ?>
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
@@ -50,7 +51,9 @@ Utilisation
       xmlns:p="http://primefaces.org/ui"
       xmlns:f="http://xmlns.jcp.org/jsf/core"
       xmlns:dav="http://java.sun.com/jsf/composite/dav">
-<!-- ... -->
+```
+Utilisation du composant
+```
 <dav:formationListe 
    value="#{formationsManagedBean.formations}"
    selection="#{sessionFormationManagedBean.sessionFormation.formation}"
