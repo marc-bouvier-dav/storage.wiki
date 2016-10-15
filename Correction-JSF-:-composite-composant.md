@@ -1,5 +1,9 @@
+Exercice 1.
+===========
+
 Composant
 ---------
+
 Composant 005-persitence/src/main/webapp/resources/dav/formationListe.xhtml
 
 ```
@@ -40,8 +44,10 @@ Composant 005-persitence/src/main/webapp/resources/dav/formationListe.xhtml
     </cc:implementation>
 </html>
 ```
+
 Utilisation
 -----------
+
 Déclaration des composants dans l'entête de la facelet.
 ```
 <?xml version='1.0' encoding='UTF-8' ?>
@@ -52,7 +58,9 @@ Déclaration des composants dans l'entête de la facelet.
       xmlns:f="http://xmlns.jcp.org/jsf/core"
       xmlns:dav="http://java.sun.com/jsf/composite/dav">
 ```
+
 Utilisation du composant
+
 ```
 <dav:formationListe 
    value="#{formationsManagedBean.formations}"
