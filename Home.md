@@ -1,1 +1,8 @@
-Welcome to the storage wiki!
+Correction des execices
+=======================
+
+JSF
+---
+
+- [composite:component]()
+- [templating]()
