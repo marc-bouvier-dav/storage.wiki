@@ -4,5 +4,5 @@ Correction des execices
 JSF
 ---
 
-- [composite:component]()
-- [templating]()
+- [composite:component](./Exercices-:-composite:composant)
+- [templating](./Exercices-:-templating)
